@@ -4,16 +4,17 @@
 ![rank](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/rayarvan77/btc-tomorrow-one-line-call/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/rayarvan77/btc-tomorrow-one-line-call/reward.svg)
 
-Entry for the [make.fun bounty](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76) — one sentence, one exact BTC/USD close call for tomorrow (11 December 2026) and the catalyst behind it.
+Entry for the [make.fun bounty](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76) — one sentence, one exact BTC/USD close call for tomorrow (12 December 2026) and the catalyst behind it.
 
 ## The call
 
-> BTC closes December 11 at $51,250 as a third straight day of spot ETF inflows — $632M in two days — keeps buyers in control above $50,000.
+> BTC closes December 12 at $45,900 as risk-off selling after the Fed's December 9 hike cracks the $46,000 support defended all Friday in thin weekend trade.
 
-## Grounding (10 December 2026)
+## Grounding (11 December 2026)
 
-- BTC traded around $49,600–$50,400, up ~5–6% in 24h after reclaiming $50,000 (CoinMarketCap, Finnhub/Binance).
-- US spot Bitcoin ETFs drew a net $418.2M on 8 Dec and $254.9M on 7 Dec — two straight inflow days totalling ~$632M, the first back-to-back inflows since 21 October, after $5.24B of outflows from 17 Nov to 4 Dec (Farside Investors / TFTC).
+- BTC traded around $46,400–$46,700 (Finnhub Binance BTC/USDT $46,428 at 09:06 UTC; day range $46,211–$48,823), down ~2.4% on the day, extending a two-day slide after briefly reclaiming $50,000 on Wednesday.
+- The driver: risk-off selling after the Federal Reserve's 9 December rate hike, with an AI/tech stock sell-off spreading from Wall Street into Asia (CoinDesk, 11 Dec).
+- $46,000 is the support zone flagged by options market structure into the 11 December expiry, defended all Friday; US spot ETF desks are shut for the weekend, so thin Saturday liquidity is where it cracks.
 
 ## Run
 
